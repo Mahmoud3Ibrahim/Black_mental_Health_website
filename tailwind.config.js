@@ -12,6 +12,10 @@ module.exports = {
         'bmhw-brown': '#4B2E05',
         'bmhw-gold': '#CFA349',
         'bmhw-white': '#FFFFFF',
+        // 2027 banner palette
+        'bmhw-earth': '#3A2A20',
+        'bmhw-green': '#4A5E4F',
+        'bmhw-amber': '#D9A441',
       },
       animation: {
         'fade-in': 'fadeIn 0.6s ease-in',

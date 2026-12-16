@@ -10,13 +10,17 @@ const inter = Inter({
   preload: true,
 });
 
+const TITLE = 'Black Mental Health Week Ottawa 2027';
+const DESCRIPTION =
+  "Black Mental Health Week Ottawa 2027, a week-long series of events on this year's theme: Mental Health Across Identities, Life Stages and Sectors. Launch Day: March 1, 2027, Ottawa Conference and Event Centre.";
+
 export const metadata: Metadata = {
   title: {
-    default: 'Ottawa Black Mental Health Week 2026',
+    default: TITLE,
     template: '%s | OBMHC',
   },
-  description: 'Theme: Substance Use and Suicide – Breaking the Silence | Ottawa Conference & Event Centre, March 2, 2026',
-  keywords: ['mental health', 'Black community', 'Ottawa', 'substance use', 'suicide prevention', 'mental health awareness', 'OBMHC', 'Ottawa Black Mental Health Coalition', 'mental wellness', 'community health'],
+  description: DESCRIPTION,
+  keywords: ['mental health', 'Black community', 'Ottawa', 'mental health awareness', 'OBMHC', 'Ottawa Black Mental Health Coalition', 'mental wellness', 'community health'],
   authors: [{ name: 'Ottawa Black Mental Health Coalition' }],
   creator: 'Ottawa Black Mental Health Coalition',
   publisher: 'Ottawa Black Mental Health Coalition',
@@ -29,16 +33,16 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Ottawa Black Mental Health Week 2026',
-    description: 'Theme: Substance Use and Suicide – Breaking the Silence | Ottawa Conference & Event Centre, March 2, 2026',
+    title: TITLE,
+    description: DESCRIPTION,
     url: 'https://bmhw2026.vercel.app',
-    siteName: 'Ottawa Black Mental Health Week 2026',
+    siteName: TITLE,
     images: [
       {
-        url: '/assets/images/og-banner.jpg',
+        url: '/assets/images/og-banner-2027.jpg',
         width: 1200,
         height: 630,
-        alt: 'Ottawa Black Mental Health Week 2026 - Breaking the Silence',
+        alt: 'Black Mental Health Week Ottawa 2027 / Semaine de la santé mentale des Noir.e.s d\'Ottawa 2027',
       },
     ],
     locale: 'en_CA',
@@ -47,9 +51,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Ottawa Black Mental Health Week 2026',
-    description: 'Theme: Substance Use and Suicide – Breaking the Silence | Ottawa Conference & Event Centre, March 2, 2026',
-    images: ['/assets/images/og-banner.jpg'],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: ['/assets/images/og-banner-2027.jpg'],
     creator: '@OBMHC',
   },
   robots: {

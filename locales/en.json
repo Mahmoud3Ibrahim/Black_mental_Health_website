@@ -9,6 +9,82 @@
     "agenda": "Agenda",
     "register": "Register"
   },
+  "y2027": {
+    "hero": {
+      "title": "Black Mental Health Week Ottawa 2027",
+      "badgeTitle": "5 Years of Excellence",
+      "badgeText": "We are stronger together.",
+      "date": "Monday, March 1, 2027 • 9:00 AM – 4:00 PM"
+    },
+    "venue": "Ottawa Conference and Event Centre, 200 Coventry Rd, Ottawa, ON K1K 4S3",
+    "overview": {
+      "title": "Overview",
+      "text": "Join us for Ottawa's Black Mental Health Week 2027, a week-long series of events dedicated to celebrating, supporting, and strengthening Black mental wellness in our community. The week will include an official launch, community workshops, professional discussions, and a closing celebration, all highlighting this year's theme:",
+      "themeLabel": "2027 theme",
+      "theme": "Mental Health Across Identities, Life Stages and Sectors"
+    },
+    "agenda": {
+      "title": "Agenda",
+      "day": "March 1, 2027 – Launch Day",
+      "time": "9:00 AM – 4:00 PM (doors open at 8:30 AM)",
+      "map": "Open in Google Maps",
+      "items": [
+        {
+          "title": "Registration and Check-in"
+        },
+        {
+          "title": "Opening Ceremony",
+          "place": "Main Hall"
+        },
+        {
+          "title": "Community Expo – Quieter Connections",
+          "place": "Main Hall"
+        },
+        {
+          "title": "Community of Practice",
+          "place": "Amphitheatre"
+        },
+        {
+          "title": "Closing Reflections & Next Steps"
+        }
+      ],
+      "headlinerLabel": "Headliner:",
+      "headliner": "To be announced",
+      "moreTitle": "More events this week",
+      "moreText": "Details coming soon"
+    },
+    "faq": {
+      "items": [
+        {
+          "question": "Is the event free?",
+          "answer": "Yes! All events are free and open to the public, but registration is required."
+        },
+        {
+          "question": "Will the sessions be bilingual?",
+          "answer": "Yes, sessions will be available in English and French."
+        },
+        {
+          "question": "Who can attend?",
+          "answer": "Everyone is welcome: individuals, families, and community organizations."
+        },
+        {
+          "question": "Is the venue accessible?",
+          "answer": "Yes, the venue is fully accessible and equipped with elevators and accessible washrooms."
+        },
+        {
+          "question": "How can I get there by public transit?",
+          "answer": "The venue is accessible by OC Transpo bus routes and is near the Tremblay LRT station."
+        },
+        {
+          "question": "Is parking available?",
+          "answer": "Paid parking is available on site, and the venue is also accessible by public transit."
+        }
+      ]
+    },
+    "highlights": {
+      "title": "2026 Highlights"
+    }
+  },
   "thankYou": {
     "title": "Ottawa Black Mental Health Week 2026",
     "subtitle": "A Journey of Connection: It Was Wonderful Having You With Us!",
@@ -220,7 +296,7 @@
     "tagline": "Let's break the silence. We are stronger, together.",
     "contact": "Contact Us",
     "email": "ottawabmhcoalition@gmail.com",
-    "rights": "© 2026 Ottawa Black Mental Health Week. All rights reserved.",
+    "rights": "© 2027 Ottawa Black Mental Health Week. All rights reserved.",
     "credits": "Black Mental Health Week is organized by the community for the community.",
     "developer": "Website design and development by Mahmoud Ibrahim© 2026"
   }

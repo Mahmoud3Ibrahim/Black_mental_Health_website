@@ -9,6 +9,82 @@
     "agenda": "Programme",
     "register": "S'inscrire"
   },
+  "y2027": {
+    "hero": {
+      "title": "Semaine de la santé mentale des Noir.e.s d'Ottawa 2027",
+      "badgeTitle": "5 ans d'excellence",
+      "badgeText": "Nous sommes plus forts ensemble.",
+      "date": "Lundi 1 mars 2027 • 9 h 00 – 16 h 00"
+    },
+    "venue": "Centre de conférences et d'événements d'Ottawa, 200, chemin Coventry, Ottawa (Ontario) K1K 4S3",
+    "overview": {
+      "title": "Aperçu",
+      "text": "Participez à la Semaine de la santé mentale des personnes noires d'Ottawa 2027, une série d'événements d'une semaine visant à célébrer, soutenir et renforcer le bien-être mental des communautés noires. La semaine comprendra un lancement officiel, des ateliers communautaires, des discussions professionnelles et une célébration de clôture — mettant en lumière le thème de cette année :",
+      "themeLabel": "Thème 2027",
+      "theme": "La santé mentale à travers les identités, les parcours de vie et les secteurs d'activité"
+    },
+    "agenda": {
+      "title": "Programme",
+      "day": "Lundi 1 mars 2027 – Journée d'ouverture",
+      "time": "9 h 00 – 16 h 00 (ouverture des portes à 8 h 30)",
+      "map": "Ouvrir dans Google Maps",
+      "items": [
+        {
+          "title": "Inscription et accueil"
+        },
+        {
+          "title": "Cérémonie d'ouverture",
+          "place": "Grande salle"
+        },
+        {
+          "title": "Expo communautaire – Connexions douces",
+          "place": "Grande salle"
+        },
+        {
+          "title": "Communauté de pratique",
+          "place": "Amphithéâtre"
+        },
+        {
+          "title": "Réflexions finales et prochaines étapes"
+        }
+      ],
+      "headlinerLabel": "Tête d'affiche :",
+      "headliner": "À annoncer",
+      "moreTitle": "D'autres événements cette semaine",
+      "moreText": "Détails à venir"
+    },
+    "faq": {
+      "items": [
+        {
+          "question": "L'événement est-il gratuit ?",
+          "answer": "Oui ! Tous les événements sont gratuits et ouverts au public, mais une inscription est requise."
+        },
+        {
+          "question": "Les séances seront-elles bilingues ?",
+          "answer": "Oui. Les séances seront offertes en anglais et en français."
+        },
+        {
+          "question": "Qui peut participer ?",
+          "answer": "Tout le monde est bienvenu : particuliers, familles et organismes communautaires."
+        },
+        {
+          "question": "Le lieu est-il accessible ?",
+          "answer": "Oui, le lieu est entièrement accessible et équipé d'ascenseurs et de toilettes accessibles."
+        },
+        {
+          "question": "Comment puis-je m'y rendre en transport en commun ?",
+          "answer": "Le site est accessible par les lignes d'autobus d'OC Transpo et se trouve près de la station de train léger Tremblay."
+        },
+        {
+          "question": "Le stationnement est-il disponible ?",
+          "answer": "Un stationnement payant est disponible sur place, et le lieu est également accessible en transport en commun."
+        }
+      ]
+    },
+    "highlights": {
+      "title": "Faits saillants 2026"
+    }
+  },
   "thankYou": {
     "title": "Semaine de la Santé Mentale des Noirs d'Ottawa 2026",
     "subtitle": "Un voyage de connexion : C'était merveilleux de vous avoir parmi nous !",
@@ -217,7 +293,7 @@
     "tagline": "Ensemble, nous brisons le silence. Ensemble, nous guérissons.",
     "contact": "Contactez-nous",
     "email": "ottawabmhcoalition@gmail.com",
-    "rights": "© 2026 Semaine de la santé mentale des noirs d'Ottawa. Tous droits réservés.",
+    "rights": "© 2027 Semaine de la santé mentale des noirs d'Ottawa. Tous droits réservés.",
     "credits": "Organisé avec amour par la communauté noire d'Ottawa pour la communauté noire.",
     "developer": "Conception et développement du site Web par Mahmoud Ibrahim© 2026"
   }

@@ -1,12 +1,14 @@
+import { EVENTBRITE_URL } from '@/lib/event2027';
+
 export default function StructuredData() {
   // Static structured data - works for both languages
   const eventData = {
     '@context': 'https://schema.org',
     '@type': 'Event',
-    name: 'Ottawa Black Mental Health Week 2026',
-    description: 'Theme: Substance Use and Suicide – Breaking the Silence. Join us for a week of Black mental health and wellness events featuring powerful keynotes, panels, workshops, training and community connection.',
-    startDate: '2026-03-02T09:00:00-05:00',
-    endDate: '2026-03-02T17:00:00-05:00',
+    name: 'Black Mental Health Week Ottawa 2027',
+    description: 'Theme: Mental Health Across Identities, Life Stages and Sectors. A week-long series of events dedicated to celebrating, supporting, and strengthening Black mental wellness in our community.',
+    startDate: '2027-03-01T09:00:00-05:00',
+    endDate: '2027-03-01T16:00:00-05:00',
     eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: {
@@ -17,6 +19,7 @@ export default function StructuredData() {
         streetAddress: '200 Coventry Rd',
         addressLocality: 'Ottawa',
         addressRegion: 'ON',
+        postalCode: 'K1K 4S3',
         addressCountry: 'CA',
       },
     },
@@ -31,10 +34,9 @@ export default function StructuredData() {
       price: '0',
       priceCurrency: 'CAD',
       availability: 'https://schema.org/InStock',
-      url: 'https://www.eventbrite.ca/e/ottawa-black-mental-health-week-2026-tickets-1090395364889',
-      validFrom: '2025-01-01',
+      url: EVENTBRITE_URL,
     },
-    image: 'https://bmhw2026.vercel.app/assets/images/og-banner.jpg',
+    image: 'https://bmhw2026.vercel.app/assets/images/og-banner-2027.jpg',
     inLanguage: ['en-CA', 'fr-CA'],
   };
 
