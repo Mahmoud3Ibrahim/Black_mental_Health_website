@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'Ottawa Black Mental Health Coalition' }],
   creator: 'Ottawa Black Mental Health Coalition',
   publisher: 'Ottawa Black Mental Health Coalition',
-  metadataBase: new URL('https://bmhw2026.vercel.app'),
+  metadataBase: new URL('https://www.bmhweek.com'),
   alternates: {
     canonical: '/',
     languages: {
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
-    url: 'https://bmhw2026.vercel.app',
+    url: 'https://www.bmhweek.com',
     siteName: TITLE,
     images: [
       {
@@ -85,9 +85,9 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.ico" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link rel="alternate" hrefLang="en" href="https://bmhw2026.vercel.app" />
-        <link rel="alternate" hrefLang="fr" href="https://bmhw2026.vercel.app?lang=fr" />
-        <link rel="alternate" hrefLang="x-default" href="https://bmhw2026.vercel.app" />
+        <link rel="alternate" hrefLang="en" href="https://www.bmhweek.com" />
+        <link rel="alternate" hrefLang="fr" href="https://www.bmhweek.com?lang=fr" />
+        <link rel="alternate" hrefLang="x-default" href="https://www.bmhweek.com" />
         <StructuredData />
       </head>
       <body className={inter.className}>

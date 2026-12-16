@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://bmhw2026.vercel.app';
+  const baseUrl = 'https://www.bmhweek.com';
   
   return [
     {

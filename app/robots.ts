@@ -7,7 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: [],
     },
-    sitemap: 'https://bmhw2026.vercel.app/sitemap.xml',
+    sitemap: 'https://www.bmhweek.com/sitemap.xml',
   };
 }
 

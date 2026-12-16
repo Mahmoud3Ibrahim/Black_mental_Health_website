@@ -27,7 +27,7 @@ export default function StructuredData() {
       '@type': 'Organization',
       name: 'Ottawa Black Mental Health Coalition',
       email: 'ottawabmhcoalition@gmail.com',
-      url: 'https://bmhw2026.vercel.app',
+      url: 'https://www.bmhweek.com',
     },
     offers: {
       '@type': 'Offer',
@@ -36,7 +36,7 @@ export default function StructuredData() {
       availability: 'https://schema.org/InStock',
       url: EVENTBRITE_URL,
     },
-    image: 'https://bmhw2026.vercel.app/assets/images/og-banner-2027.jpg',
+    image: 'https://www.bmhweek.com/assets/images/og-banner-2027.jpg',
     inLanguage: ['en-CA', 'fr-CA'],
   };
 
@@ -44,8 +44,8 @@ export default function StructuredData() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'Ottawa Black Mental Health Coalition',
-    url: 'https://bmhw2026.vercel.app',
-    logo: 'https://bmhw2026.vercel.app/assets/logos/obmh-en.png',
+    url: 'https://www.bmhweek.com',
+    logo: 'https://www.bmhweek.com/assets/logos/obmh-en.png',
     contactPoint: {
       '@type': 'ContactPoint',
       email: 'ottawabmhcoalition@gmail.com',
