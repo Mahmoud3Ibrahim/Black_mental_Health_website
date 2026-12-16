@@ -4,7 +4,7 @@ import { useEffect, useState, useCallback } from 'react';
 import Image from 'next/image';
 import { useTranslation } from 'react-i18next';
 
-const VISIBLE_MS = 7_000;
+const VISIBLE_SECONDS = 10;
 const FADE_MS = 600;
 
 export default function CelebrationSplash() {
@@ -13,6 +13,7 @@ export default function CelebrationSplash() {
   const [show, setShow] = useState(false);
   const [entered, setEntered] = useState(false);
   const [fading, setFading] = useState(false);
+  const [secondsLeft, setSecondsLeft] = useState(VISIBLE_SECONDS);
 
   const dismiss = useCallback(() => {
     setFading(true);
@@ -25,14 +26,19 @@ export default function CelebrationSplash() {
     setShow(true);
     // next frame: trigger the enter transition
     const raf = requestAnimationFrame(() => setEntered(true));
-    const fadeTimer = window.setTimeout(() => setFading(true), VISIBLE_MS);
-    const hideTimer = window.setTimeout(() => setShow(false), VISIBLE_MS + FADE_MS);
-    return () => {
-      cancelAnimationFrame(raf);
-      window.clearTimeout(fadeTimer);
-      window.clearTimeout(hideTimer);
-    };
+    return () => cancelAnimationFrame(raf);
   }, []);
+
+  // Count down on the Skip button, then close automatically.
+  useEffect(() => {
+    if (!show || fading) return;
+    if (secondsLeft === 0) {
+      dismiss();
+      return;
+    }
+    const timer = window.setTimeout(() => setSecondsLeft((s) => s - 1), 1000);
+    return () => window.clearTimeout(timer);
+  }, [show, fading, secondsLeft, dismiss]);
 
   // Lock body scroll while the overlay is visible.
   useEffect(() => {
@@ -57,11 +63,12 @@ export default function CelebrationSplash() {
   if (!mounted || !show) return null;
 
   const lang = (i18n.resolvedLanguage ?? i18n.language).startsWith('fr') ? 'fr' : 'en';
-  const src =
+  // One bilingual banner for both languages.
+  const src = '/assets/images/welcome-2027.webp';
+  const alt =
     lang === 'fr'
-      ? '/assets/images/Stronger_Togethr_FR.png'
-      : '/assets/images/Stronger_Togethr_EN.png';
-  const alt = lang === 'fr' ? 'Plus forts ensemble' : 'Stronger Together';
+      ? "Bienvenue à la Semaine de la santé mentale des Noir.e.s d'Ottawa 2027. 5 ans d'excellence : Nous sommes plus forts ensemble."
+      : 'Welcome to Black Mental Health Week Ottawa 2027. 5 Years of Excellence: We are stronger together.';
   const skipLabel = lang === 'fr' ? 'Passer' : 'Skip';
 
   return (
@@ -91,8 +98,8 @@ export default function CelebrationSplash() {
           <Image
             src={src}
             alt={alt}
-            width={1200}
-            height={800}
+            width={1800}
+            height={896}
             priority
             sizes="(max-width: 768px) 92vw, 70vw"
             className="h-auto max-h-[80vh] w-auto max-w-[92vw] rounded-3xl object-contain"
@@ -102,9 +109,10 @@ export default function CelebrationSplash() {
         <button
           type="button"
           onClick={dismiss}
-          className="absolute -bottom-14 left-1/2 -translate-x-1/2 rounded-full bg-bmhw-gold px-6 py-2.5 text-sm font-bold text-bmhw-black shadow-lg transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-bmhw-gold/60"
+          aria-label={skipLabel}
+          className="absolute -bottom-16 left-1/2 -translate-x-1/2 whitespace-nowrap tabular-nums rounded-full bg-bmhw-gold px-6 py-2.5 text-sm font-bold text-bmhw-black shadow-lg transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-bmhw-gold/60"
         >
-          {skipLabel}
+          {skipLabel} ({secondsLeft})
         </button>
       </div>
     </div>
