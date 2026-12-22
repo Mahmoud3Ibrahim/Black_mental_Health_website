@@ -103,7 +103,7 @@ export default function FeaturedPerformer() {
                   href="https://nnerjie.fanlink.tv/tugofwar"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-bmhw-gold underline hover:text-yellow-400 block mt-4"
+                  className="text-bmhw-gold underline hover:text-white block mt-4"
                 >
                   {t('performer.listen')}
                 </a>

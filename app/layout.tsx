@@ -10,9 +10,9 @@ const inter = Inter({
   preload: true,
 });
 
-const TITLE = 'Black Mental Health Week Ottawa 2027';
+const TITLE = 'Ottawa Black Mental Health Week 2027';
 const DESCRIPTION =
-  "Black Mental Health Week Ottawa 2027, a week-long series of events on this year's theme: Mental Health Across Identities, Life Stages and Sectors. Launch Day: March 1, 2027, Ottawa Conference and Event Centre.";
+  "Ottawa Black Mental Health Week 2027: a free, bilingual week of workshops, conversations and celebration. Launch Day is March 1, 2027 at the Ottawa Conference and Event Centre. Register now.";
 
 export const metadata: Metadata = {
   title: {
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
         url: '/assets/images/og-banner-2027.jpg',
         width: 1200,
         height: 630,
-        alt: 'Black Mental Health Week Ottawa 2027 / Semaine de la santé mentale des Noir.e.s d\'Ottawa 2027',
+        alt: 'Ottawa Black Mental Health Week 2027 / Semaine de la santé mentale des personnes noires d\'Ottawa 2027',
       },
     ],
     locale: 'en_CA',

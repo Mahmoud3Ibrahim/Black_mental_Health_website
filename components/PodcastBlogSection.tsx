@@ -55,9 +55,12 @@ export default function PodcastBlogSection() {
         <div className="relative z-10 w-full max-w-5xl mx-auto px-3 sm:px-6 lg:px-8">
           {/* Frame aligned with ThankYouPage photo slider (inner track) */}
           <div className="relative rounded-3xl overflow-hidden bg-bmhw-black/50 shadow-2xl ring-2 ring-bmhw-gold/40 p-3 sm:p-5 md:p-6">
-            <div className="absolute inset-0 rounded-3xl shadow-[0_0_60px_rgba(207,163,73,0.3)] pointer-events-none" aria-hidden />
+            <div className="absolute inset-0 rounded-3xl shadow-[0_0_60px_rgba(177,216,183,0.3)] pointer-events-none" aria-hidden />
 
             <div className="relative z-10 text-center space-y-3 sm:space-y-5">
+              <p className="inline-block rounded-full bg-bmhw-mint px-4 py-1 text-sm font-bold uppercase tracking-wide text-bmhw-ink">
+                {t('podcast.archiveLabel')}
+              </p>
               <h2 className="text-lg sm:text-xl md:text-2xl font-extrabold text-white leading-tight drop-shadow-lg px-1 sm:px-0 tracking-tight">
                 {t('podcast.title')}
               </h2>

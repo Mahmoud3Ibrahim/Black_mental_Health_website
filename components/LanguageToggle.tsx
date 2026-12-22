@@ -22,7 +22,7 @@ export default function LanguageToggle({ className }: LanguageToggleProps = {}) 
   };
 
   const baseClasses =
-    'bg-bmhw-gold text-bmhw-black px-5 py-2 rounded-full font-bold hover:bg-yellow-400 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105';
+    'bg-bmhw-mint text-bmhw-ink px-5 py-2 rounded-full font-bold hover:brightness-95 transition-all duration-300 shadow-md hover:shadow-lg focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-bmhw-teal/50';
 
   // SSR + first client paint: stable "FR" (default lng is en → user switches to FR). After mount, read detector/localStorage without hydration mismatch.
   const lang = mounted ? (i18n.resolvedLanguage ?? i18n.language) : 'en';

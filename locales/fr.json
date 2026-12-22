@@ -11,23 +11,41 @@
   },
   "y2027": {
     "hero": {
-      "title": "Semaine de la santé mentale des Noir.e.s d'Ottawa 2027",
-      "badgeTitle": "5 ans d'excellence",
-      "badgeText": "Nous sommes plus forts ensemble.",
-      "date": "Lundi 1 mars 2027 • 9 h 00 – 16 h 00"
+      "title": "Semaine de la santé mentale des personnes noires d'Ottawa 2027",
+      "theme": "La santé mentale à travers les identités, les parcours de vie et les secteurs d'activité",
+      "text": "Une semaine complète pour célébrer, soutenir et renforcer le bien-être mental des communautés noires, par la communauté, pour la communauté. Venez comme vous êtes. Amenez vos proches.",
+      "date": "Journée d'ouverture : lundi 1er mars 2027",
+      "venue": "Centre de conférences et d'événements d'Ottawa, 200, chemin Coventry",
+      "register": "Je m'inscris",
+      "free": "Gratuit. Inscription obligatoire."
     },
-    "venue": "Centre de conférences et d'événements d'Ottawa, 200, chemin Coventry, Ottawa (Ontario) K1K 4S3",
-    "overview": {
-      "title": "Aperçu",
-      "text": "Participez à la Semaine de la santé mentale des personnes noires d'Ottawa 2027, une série d'événements d'une semaine visant à célébrer, soutenir et renforcer le bien-être mental des communautés noires. La semaine comprendra un lancement officiel, des ateliers communautaires, des discussions professionnelles et une célébration de clôture — mettant en lumière le thème de cette année :",
-      "themeLabel": "Thème 2027",
-      "theme": "La santé mentale à travers les identités, les parcours de vie et les secteurs d'activité"
+    "expect": {
+      "title": "À quoi s'attendre",
+      "intro": "Cette année, nous explorons la santé mentale dans toutes les dimensions de qui nous sommes : nos identités, nos étapes de vie et les milieux où nous travaillons, apprenons et servons. La semaine comprend :",
+      "items": [
+        {
+          "title": "Lancement officiel",
+          "text": "Une journée de cérémonie d'ouverture, de rencontres et de communauté."
+        },
+        {
+          "title": "Ateliers communautaires",
+          "text": "Des espaces pour apprendre, réfléchir et guérir ensemble."
+        },
+        {
+          "title": "Discussions professionnelles",
+          "text": "Des échanges pour les intervenants, les organismes et les leaders de divers secteurs."
+        },
+        {
+          "title": "Célébration de clôture",
+          "text": "Une fête joyeuse pour poursuivre le travail ensemble."
+        }
+      ],
+      "bilingual": "Toutes les séances sont offertes en français et en anglais."
     },
     "agenda": {
-      "title": "Programme",
-      "day": "Lundi 1 mars 2027 – Journée d'ouverture",
-      "time": "9 h 00 – 16 h 00 (ouverture des portes à 8 h 30)",
-      "map": "Ouvrir dans Google Maps",
+      "title": "Programme de la journée d'ouverture",
+      "day": "Lundi 1er mars 2027 · Centre de conférences et d'événements d'Ottawa",
+      "doors": "Accueil dès 8 h 30",
       "items": [
         {
           "title": "Inscription et accueil"
@@ -37,8 +55,7 @@
           "place": "Grande salle"
         },
         {
-          "title": "Expo communautaire – Connexions douces",
-          "place": "Grande salle"
+          "title": "Expo communautaire"
         },
         {
           "title": "Communauté de pratique",
@@ -48,16 +65,13 @@
           "title": "Réflexions finales et prochaines étapes"
         }
       ],
-      "headlinerLabel": "Tête d'affiche :",
-      "headliner": "À annoncer",
-      "moreTitle": "D'autres événements cette semaine",
-      "moreText": "Détails à venir"
+      "cta": "Réservez votre place"
     },
     "faq": {
       "items": [
         {
           "question": "L'événement est-il gratuit ?",
-          "answer": "Oui ! Tous les événements sont gratuits et ouverts au public, mais une inscription est requise."
+          "answer": "Oui. Tous les événements sont gratuits et ouverts au public, mais une inscription est requise."
         },
         {
           "question": "Les séances seront-elles bilingues ?",
@@ -69,17 +83,29 @@
         },
         {
           "question": "Le lieu est-il accessible ?",
-          "answer": "Oui, le lieu est entièrement accessible et équipé d'ascenseurs et de toilettes accessibles."
+          "answer": "Oui. Le lieu est entièrement accessible et équipé d'ascenseurs et de toilettes accessibles."
         },
         {
           "question": "Comment puis-je m'y rendre en transport en commun ?",
-          "answer": "Le site est accessible par les lignes d'autobus d'OC Transpo et se trouve près de la station de train léger Tremblay."
+          "answer": "Le site est desservi par les lignes d'autobus d'OC Transpo et se trouve près de la station de train léger Tremblay."
         },
         {
           "question": "Le stationnement est-il disponible ?",
-          "answer": "Un stationnement payant est disponible sur place, et le lieu est également accessible en transport en commun."
+          "answer": "Un stationnement payant est disponible sur place."
         }
       ]
+    },
+    "there": {
+      "title": "S'y rendre",
+      "venue": "Centre de conférences et d'événements d'Ottawa",
+      "address": "200, chemin Coventry, Ottawa (Ontario) K1K 4S3",
+      "notes": "Près de la station Tremblay · Stationnement payant sur place",
+      "directions": "Obtenir l'itinéraire",
+      "mapTitle": "Carte du Centre de conférences et d'événements d'Ottawa"
+    },
+    "closing": {
+      "tagline": "Brisons le silence. Ensemble, nous sommes plus forts.",
+      "cta": "Inscrivez-vous à la SSMPN 2027"
     },
     "highlights": {
       "title": "Faits saillants 2026"
@@ -94,6 +120,7 @@
     "slideIndicator": "Diapositive {{current}} sur {{total}}"
   },
   "podcast": {
+    "archiveLabel": "SSMPN 2026",
     "title": "OBMHC - Collaboration PODCAST Thoughtful Therapist et la SMNO",
     "description": "Usage de substances, suicide et pouvoir de guérison d'une conversation honnête. Un épisode spécial de la Semaine de la santé mentale des Noirs avec Thoughtful Therapist, Papa-Ladjiké et N'nerjie.",
     "listen": "Écouter",
@@ -213,7 +240,7 @@
   },
   "performer": {
     "subtitle": "Quand l'art devient guérison",
-    "title": "Artiste vedette pour l'année 2026",
+    "title": "Artiste vedette 2026",
     "description": "La musique, la danse, la narration et les arts créatifs sont associés à des pratiques culturellement affirmatives en santé mentale. L’OBMHC reconnaît le rôle important que jouent les arts dans le soutien de la santé mentale et du bien-être.",
     "meet": "Découvrez notre artiste",
     "name": "N'nerjie",
@@ -293,7 +320,7 @@
     "tagline": "Ensemble, nous brisons le silence. Ensemble, nous guérissons.",
     "contact": "Contactez-nous",
     "email": "ottawabmhcoalition@gmail.com",
-    "rights": "© 2027 Semaine de la santé mentale des noirs d'Ottawa. Tous droits réservés.",
+    "rights": "© 2027 Semaine de la santé mentale des personnes noires d'Ottawa. Tous droits réservés.",
     "credits": "Organisé avec amour par la communauté noire d'Ottawa pour la communauté noire.",
     "developer": "Conception et développement du site Web par Mahmoud Ibrahim© 2026"
   }

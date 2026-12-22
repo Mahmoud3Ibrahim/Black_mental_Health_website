@@ -7,22 +7,15 @@ export default function Footer() {
   const { t } = useTranslation();
 
   return (
-    <footer className="relative bg-gradient-to-b from-bmhw-black via-bmhw-brown/20 to-bmhw-black border-t border-bmhw-gold/20">
+    <footer className="relative bg-white border-t border-bmhw-teal/20">
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-
-        {/* Tagline */}
-        <div className="text-center mb-8">
-          <p className="text-xl sm:text-2xl md:text-3xl font-bold text-bmhw-gold italic drop-shadow-lg leading-snug px-4">
-            {t('footer.tagline')}
-          </p>
-        </div>
 
         {/* Contact Info */}
         <div className="text-center mb-6">
-          <p className="text-stone-300 mb-1.5 font-semibold text-sm sm:text-base leading-snug">{t('footer.contact')}</p>
+          <p className="text-bmhw-ink mb-1.5 font-semibold text-sm sm:text-base leading-snug">{t('footer.contact')}</p>
           <a
             href="mailto:ottawabmhcoalition@gmail.com"
-            className="text-bmhw-gold hover:text-yellow-400 transition-colors duration-300 text-base sm:text-lg font-medium"
+            className="text-bmhw-teal hover:underline transition-colors duration-300 text-base sm:text-lg font-medium"
           >
             {t('footer.email')}
           </a>
@@ -34,7 +27,7 @@ export default function Footer() {
             href="https://www.facebook.com/OBMHC"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-12 h-12 sm:w-14 sm:h-14 bg-transparent border-2 border-bmhw-gold/50 rounded-full flex items-center justify-center text-bmhw-gold hover:bg-bmhw-gold hover:text-bmhw-black transition-all duration-300 transform hover:scale-110 shadow-lg hover:shadow-bmhw-gold/50"
+            className="w-12 h-12 sm:w-14 sm:h-14 bg-transparent border-2 border-bmhw-teal/40 rounded-full flex items-center justify-center text-bmhw-teal hover:bg-bmhw-teal hover:text-white transition-all duration-300"
             aria-label="Facebook"
           >
             <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -46,7 +39,7 @@ export default function Footer() {
             href="https://www.linkedin.com/company/ottawa-black-mental-health-coalition/"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-12 h-12 sm:w-14 sm:h-14 bg-transparent border-2 border-bmhw-gold/50 rounded-full flex items-center justify-center text-bmhw-gold hover:bg-bmhw-gold hover:text-bmhw-black transition-all duration-300 transform hover:scale-110 shadow-lg hover:shadow-bmhw-gold/50"
+            className="w-12 h-12 sm:w-14 sm:h-14 bg-transparent border-2 border-bmhw-teal/40 rounded-full flex items-center justify-center text-bmhw-teal hover:bg-bmhw-teal hover:text-white transition-all duration-300"
             aria-label="LinkedIn"
           >
             <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -58,7 +51,7 @@ export default function Footer() {
             href="https://www.instagram.com/obmh.c/"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-12 h-12 sm:w-14 sm:h-14 bg-transparent border-2 border-bmhw-gold/50 rounded-full flex items-center justify-center text-bmhw-gold hover:bg-bmhw-gold hover:text-bmhw-black transition-all duration-300 transform hover:scale-110 shadow-lg hover:shadow-bmhw-gold/50"
+            className="w-12 h-12 sm:w-14 sm:h-14 bg-transparent border-2 border-bmhw-teal/40 rounded-full flex items-center justify-center text-bmhw-teal hover:bg-bmhw-teal hover:text-white transition-all duration-300"
             aria-label="Instagram"
           >
             <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -69,16 +62,16 @@ export default function Footer() {
 
         {/* Credits */}
         <div className="text-center mb-4">
-          <p className="text-gray-400 italic text-xs sm:text-sm leading-snug">{t('footer.credits')}</p>
+          <p className="text-bmhw-ink/70 italic text-xs sm:text-sm leading-snug">{t('footer.credits')}</p>
         </div>
 
         {/* Copyright */}
-        <div className="text-center text-gray-500 text-xs sm:text-sm mb-4">
+        <div className="text-center text-bmhw-ink/70 text-xs sm:text-sm mb-4">
           <p className="leading-snug">{t('footer.rights')}</p>
         </div>
 
         {/* Developed by AlexNorth */}
-        <div className="text-center pt-4 border-t border-bmhw-gold/20">
+        <div className="text-center pt-4 border-t border-bmhw-teal/20">
           <div className="flex items-center justify-center gap-3">
             <Image
               src="/assets/images/alexnorth-credit.png"
@@ -87,13 +80,13 @@ export default function Footer() {
               height={16}
               className="h-4 w-4 shrink-0"
             />
-            <span className="text-gray-400 text-xs">
+            <span className="text-bmhw-ink/70 text-xs">
               Developed by{' '}
               <a
                 href="https://alexnorth.ca/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-400 hover:text-bmhw-gold transition-colors duration-300"
+                className="text-bmhw-ink/70 hover:text-bmhw-teal transition-colors duration-300"
               >
                 AlexNorth Digital — Mahmoud Ibrahim
               </a>
@@ -102,7 +95,7 @@ export default function Footer() {
               href="https://www.linkedin.com/in/mahmoud3ibrahim/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-400 hover:text-bmhw-gold transition-colors duration-300"
+              className="text-bmhw-ink/70 hover:text-bmhw-teal transition-colors duration-300"
               aria-label="LinkedIn"
             >
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">

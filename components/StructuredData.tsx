@@ -5,8 +5,8 @@ export default function StructuredData() {
   const eventData = {
     '@context': 'https://schema.org',
     '@type': 'Event',
-    name: 'Black Mental Health Week Ottawa 2027',
-    description: 'Theme: Mental Health Across Identities, Life Stages and Sectors. A week-long series of events dedicated to celebrating, supporting, and strengthening Black mental wellness in our community.',
+    name: 'Ottawa Black Mental Health Week 2027',
+    description: 'Ottawa Black Mental Health Week 2027: a free, bilingual week of workshops, conversations and celebration. Launch Day is March 1, 2027 at the Ottawa Conference and Event Centre. Register now.',
     startDate: '2027-03-01T09:00:00-05:00',
     endDate: '2027-03-01T16:00:00-05:00',
     eventStatus: 'https://schema.org/EventScheduled',

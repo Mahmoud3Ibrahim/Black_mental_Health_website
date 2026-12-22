@@ -91,7 +91,7 @@ export default function ThankYouPage() {
             {mounted ? t('thankYou.title') : 'Ottawa Black Mental Health Week 2026'}
           </h3>
 
-          <div className="inline-block bg-gradient-to-r from-bmhw-gold via-yellow-500 to-bmhw-gold px-5 py-1 sm:px-7 sm:py-2 rounded-2xl shadow-2xl">
+          <div className="inline-block bg-gradient-to-r from-bmhw-gold via-bmhw-gold to-bmhw-gold px-5 py-1 sm:px-7 sm:py-2 rounded-2xl shadow-2xl">
             <p className="text-base sm:text-lg md:text-xl lg:text-2xl font-bold text-bmhw-black italic drop-shadow-sm">
               {mounted ? t('thankYou.subtitle') : 'A Journey of Connection: It Was Wonderful Having You With Us!'}
             </p>
@@ -125,7 +125,7 @@ export default function ThankYouPage() {
                   quality={72}
                 />
               </div>
-              <div className="absolute inset-0 rounded-3xl shadow-[0_0_60px_rgba(207,163,73,0.3)] pointer-events-none" />
+              <div className="absolute inset-0 rounded-3xl shadow-[0_0_60px_rgba(177,216,183,0.3)] pointer-events-none" />
             </div>
 
             <button

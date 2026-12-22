@@ -9,13 +9,14 @@ module.exports = {
     extend: {
       colors: {
         'bmhw-black': '#000000',
-        'bmhw-brown': '#4B2E05',
-        'bmhw-gold': '#CFA349',
+        // 2027 palette: the old brown and gold names now map to the new teal and mint
+        'bmhw-brown': '#43727A',
+        'bmhw-gold': '#B1D8B7',
         'bmhw-white': '#FFFFFF',
-        // 2027 banner palette
-        'bmhw-earth': '#3A2A20',
-        'bmhw-green': '#4A5E4F',
-        'bmhw-amber': '#D9A441',
+        'bmhw-cream': '#F8F7F4',
+        'bmhw-mint': '#B1D8B7',
+        'bmhw-teal': '#43727A',
+        'bmhw-ink': '#1F2A2C',
       },
       animation: {
         'fade-in': 'fadeIn 0.6s ease-in',

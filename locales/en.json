@@ -11,23 +11,41 @@
   },
   "y2027": {
     "hero": {
-      "title": "Black Mental Health Week Ottawa 2027",
-      "badgeTitle": "5 Years of Excellence",
-      "badgeText": "We are stronger together.",
-      "date": "Monday, March 1, 2027 • 9:00 AM – 4:00 PM"
+      "title": "Ottawa Black Mental Health Week 2027",
+      "theme": "Mental Health Across Identities, Life Stages and Sectors",
+      "text": "A full week of celebrating, supporting and strengthening Black mental wellness, built by the community, for the community. Come as you are. Bring your people.",
+      "date": "Launch Day: Monday, March 1, 2027",
+      "venue": "Ottawa Conference and Event Centre, 200 Coventry Road",
+      "register": "Register now",
+      "free": "Free. Registration required."
     },
-    "venue": "Ottawa Conference and Event Centre, 200 Coventry Rd, Ottawa, ON K1K 4S3",
-    "overview": {
-      "title": "Overview",
-      "text": "Join us for Ottawa's Black Mental Health Week 2027, a week-long series of events dedicated to celebrating, supporting, and strengthening Black mental wellness in our community. The week will include an official launch, community workshops, professional discussions, and a closing celebration, all highlighting this year's theme:",
-      "themeLabel": "2027 theme",
-      "theme": "Mental Health Across Identities, Life Stages and Sectors"
+    "expect": {
+      "title": "What to expect",
+      "intro": "This year we're looking at mental health across every part of who we are: our identities, our stages of life, and the places we work, learn and serve. The week includes:",
+      "items": [
+        {
+          "title": "Official Launch",
+          "text": "A day of opening ceremony, connection and community."
+        },
+        {
+          "title": "Community Workshops",
+          "text": "Hands-on spaces to learn, reflect and heal together."
+        },
+        {
+          "title": "Professional Discussions",
+          "text": "Conversations for practitioners, organizations and sector leaders."
+        },
+        {
+          "title": "Closing Celebration",
+          "text": "A joyful send-off to carry the work forward."
+        }
+      ],
+      "bilingual": "All sessions are offered in English and French."
     },
     "agenda": {
-      "title": "Agenda",
-      "day": "March 1, 2027 – Launch Day",
-      "time": "9:00 AM – 4:00 PM (doors open at 8:30 AM)",
-      "map": "Open in Google Maps",
+      "title": "Launch Day schedule",
+      "day": "Monday, March 1, 2027 · Ottawa Conference and Event Centre",
+      "doors": "Doors open at 8:30 AM",
       "items": [
         {
           "title": "Registration and Check-in"
@@ -37,49 +55,57 @@
           "place": "Main Hall"
         },
         {
-          "title": "Community Expo – Quieter Connections",
-          "place": "Main Hall"
+          "title": "Community Expo"
         },
         {
           "title": "Community of Practice",
           "place": "Amphitheatre"
         },
         {
-          "title": "Closing Reflections & Next Steps"
+          "title": "Closing Reflections and Next Steps"
         }
       ],
-      "headlinerLabel": "Headliner:",
-      "headliner": "To be announced",
-      "moreTitle": "More events this week",
-      "moreText": "Details coming soon"
+      "cta": "Save your spot"
     },
     "faq": {
       "items": [
         {
           "question": "Is the event free?",
-          "answer": "Yes! All events are free and open to the public, but registration is required."
+          "answer": "Yes. All events are free and open to the public, but registration is required."
         },
         {
           "question": "Will the sessions be bilingual?",
-          "answer": "Yes, sessions will be available in English and French."
+          "answer": "Yes. Sessions will be offered in English and French."
         },
         {
           "question": "Who can attend?",
-          "answer": "Everyone is welcome: individuals, families, and community organizations."
+          "answer": "Everyone is welcome: individuals, families and community organizations."
         },
         {
           "question": "Is the venue accessible?",
-          "answer": "Yes, the venue is fully accessible and equipped with elevators and accessible washrooms."
+          "answer": "Yes. The venue is fully accessible, with elevators and accessible washrooms."
         },
         {
           "question": "How can I get there by public transit?",
-          "answer": "The venue is accessible by OC Transpo bus routes and is near the Tremblay LRT station."
+          "answer": "The venue is served by OC Transpo bus routes and is near Tremblay LRT station."
         },
         {
           "question": "Is parking available?",
-          "answer": "Paid parking is available on site, and the venue is also accessible by public transit."
+          "answer": "Paid parking is available on site."
         }
       ]
+    },
+    "there": {
+      "title": "Getting there",
+      "venue": "Ottawa Conference and Event Centre",
+      "address": "200 Coventry Road, Ottawa, ON K1K 4S3",
+      "notes": "Near Tremblay LRT station · Paid parking on site",
+      "directions": "Get directions",
+      "mapTitle": "Map of the Ottawa Conference and Event Centre"
+    },
+    "closing": {
+      "tagline": "Let's break the silence. We are stronger, together.",
+      "cta": "Register for BMHW 2027"
     },
     "highlights": {
       "title": "2026 Highlights"
@@ -94,6 +120,7 @@
     "slideIndicator": "Slide {{current}} of {{total}}"
   },
   "podcast": {
+    "archiveLabel": "BMHW 2026",
     "title": "OBMHC - Thoughtful Therapist BMHW Collaboration PODCAST",
     "description": "Substance Use, Suicide, and the Healing Power of Honest Conversation. A special Black Mental Health Week episode with the Thoughtful Therapist, Papa-Ladjiké and N'nerjie.",
     "listen": "Listen",
@@ -216,7 +243,7 @@
   },
   "performer": {
     "subtitle": "When Art Becomes Healing",
-    "title": "Featured Performer for Year 2026",
+    "title": "Featured Performer 2026",
     "description": "Music, dance, storytelling and the creative arts have been linked to culturally-affirming practices in mental health. OBMHC recognizes the important role that the arts have in supporting mental health and wellbeing.",
     "meet": "Meet Our Artist",
     "name": "N'nerjie",

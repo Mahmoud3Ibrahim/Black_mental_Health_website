@@ -67,8 +67,8 @@ export default function CelebrationSplash() {
   const src = '/assets/images/welcome-2027.webp';
   const alt =
     lang === 'fr'
-      ? "Bienvenue à la Semaine de la santé mentale des Noir.e.s d'Ottawa 2027. 5 ans d'excellence : Nous sommes plus forts ensemble."
-      : 'Welcome to Black Mental Health Week Ottawa 2027. 5 Years of Excellence: We are stronger together.';
+      ? "Bienvenue à la Semaine de la santé mentale des personnes noires d'Ottawa 2027. 5 ans d'excellence : Nous sommes plus forts ensemble."
+      : 'Welcome to Ottawa Black Mental Health Week 2027. 5 Years of Excellence: We are stronger together.';
   const skipLabel = lang === 'fr' ? 'Passer' : 'Skip';
 
   return (
@@ -92,7 +92,7 @@ export default function CelebrationSplash() {
           className="rounded-3xl ring-1 ring-bmhw-gold/40"
           style={{
             boxShadow:
-              '0 0 0 1px rgba(207,163,73,0.25), 0 25px 60px -15px rgba(207,163,73,0.45), 0 0 90px -10px rgba(207,163,73,0.35)',
+              '0 0 0 1px rgba(177,216,183,0.25), 0 25px 60px -15px rgba(177,216,183,0.45), 0 0 90px -10px rgba(177,216,183,0.35)',
           }}
         >
           <Image
